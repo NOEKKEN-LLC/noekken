@@ -28,20 +28,11 @@ Your traffic is encrypted all the way from your device to our servers, so public
 
 <br><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/connected-dark.png">
-  <img src="assets/connected-light.png" width="250" alt="Connected to Finland">
-</picture>
+<img src="assets/connected.png" width="250" alt="Connected to Finland">
 &nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/locations-dark.png">
-  <img src="assets/locations-light.png" width="250" alt="Choosing a location">
-</picture>
+<img src="assets/locations.png" width="250" alt="Choosing a location">
 &nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/settings-dark.png">
-  <img src="assets/settings-light.png" width="250" alt="Settings">
-</picture>
+<img src="assets/settings.png" width="250" alt="Settings">
 
 </div>
 
